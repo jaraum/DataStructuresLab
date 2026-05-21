@@ -1,3 +1,0 @@
-E:/project/dsEx/Ex1_2/cmake-build-debug/CMakeFiles/Ex1_2.dir
-E:/project/dsEx/Ex1_2/cmake-build-debug/CMakeFiles/edit_cache.dir
-E:/project/dsEx/Ex1_2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
