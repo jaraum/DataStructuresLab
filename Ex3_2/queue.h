@@ -5,7 +5,6 @@
 #ifndef DSEX_QUEUE_H
 #define DSEX_QUEUE_H
 
-#include "mgraph.h"
 
 // 队列结构定义
 typedef struct {
