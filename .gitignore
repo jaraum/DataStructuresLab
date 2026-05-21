@@ -1,8 +1,48 @@
-/Ex1_1/.clang-format
-/Ex1_2/.clang-format
-/Ex1_3/.clang-format
-/Ex1_3_HEAD/.clang-format
-/Ex2_1/.clang-format
-/Ex2_2/.clang-format
-/Ex2_2_linkedlist/.clang-format
+# IDE and Editor Config
+.idea/
+.clion/
+.vscode/
+*.clang-format
+.clang-format
 
+# CMake Build Directories
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeLists.txt.user*
+
+# Build Outputs and Artifacts
+*.exe
+*.lib
+*.a
+*.o
+*.so
+*.dylib
+*.obj
+*.out
+
+# CMake Cache and Temp Files
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+compile_commands.json
+*.cmake
+CMakeUserPresets.json
+CMakePresets.json.user*
+
+# Testing and Debug
+Testing/
+*.gcda
+*.gcno
+
+# OS and Temp Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+*~
+
+# Backup Files
+*.bak
+*.backup
