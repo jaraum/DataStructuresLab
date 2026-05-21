@@ -23,4 +23,10 @@ typedef struct lGraph {
   ENode **a;
 } LGraph;
 
+Status Init(LGraph *lg, int nSize);
+void Destroy(LGraph *lg);
+Status Exist(LGraph *lg, int u, int v);
+Status Insert(LGraph *lg, int u, int v, ElemType w);
+Status Remove(LGraph *lg, int u, int v);
+
 #endif // DSEX_LGRAPH_H
