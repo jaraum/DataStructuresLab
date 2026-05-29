@@ -49,7 +49,7 @@ Status Insert(LGraph *lg, int u, int v, ElemType w) {
   ENode *p;
   if (u < 0 || v < 0 || u > lg->n - 1 || v > lg->n - 1 || u == v)
     return ERROR;
-  if (Exist(lg, u, v))
+  if (Exist(lg, u, v) == OK)
     return ERROR;
   p = (ENode *)malloc(sizeof(ENode));
   p->adjVex = v;
