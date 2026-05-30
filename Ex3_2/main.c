@@ -16,7 +16,7 @@ Status DFS(LGraph *lg, int start);
 int main() {
 
   // ============ 默认demo图（已注释） ============
-  /*
+
   // 创建图，5个顶点
   LGraph lg;
   Init(&lg, 5);
@@ -40,55 +40,54 @@ int main() {
 
   // 销毁图
   Destroy(&lg);
-  */
+
   // ===============================================
 
   // ============ 手动创建图 ============
-  LGraph lg;
-  int vertexCount, edgeCount, start;
-
-  // 输入顶点数
-  printf("Please input the number of vertices: ");
-  scanf("%d", &vertexCount);
-
-  // 初始化图
-  Init(&lg, vertexCount);
-
-  // 输入边数
-  printf("Please input the number of edges: ");
-  scanf("%d", &edgeCount);
-
-  // 手动添加边
-  printf("Please input %d edges (format: from to weight):\n", edgeCount);
-  for (int i = 0; i < edgeCount; i++) {
-    int u, v, w;
-    printf("Edge %d: ", i + 1);
-    scanf("%d %d %d", &u, &v, &w);
-
-    if (Insert(&lg, u, v, w) == ERROR) {
-      printf("  Insert failed! Invalid vertex numbers or edge already exists.\n");
-      i--; // 重新输入这条边
-    } else {
-      printf("  Insert success.\n");
-    }
-  }
-
-  // 输入遍历起点
-  printf("\nPlease input the start vertex for BFS: ");
-  scanf("%d", &start);
-  BFS(&lg, start);
-
-  printf("Please input the start vertex for DFS: ");
-  scanf("%d", &start);
-  DFS(&lg, start);
-
-  // 销毁图
-  Destroy(&lg);
+  // LGraph lg;
+  // int vertexCount, edgeCount, start;
+  //
+  // // 输入顶点数
+  // printf("Please input the number of vertices: ");
+  // scanf("%d", &vertexCount);
+  //
+  // // 初始化图
+  // Init(&lg, vertexCount);
+  //
+  // // 输入边数
+  // printf("Please input the number of edges: ");
+  // scanf("%d", &edgeCount);
+  //
+  // // 手动添加边
+  // printf("Please input %d edges (format: from to weight):\n", edgeCount);
+  // for (int i = 0; i < edgeCount; i++) {
+  //   int u, v, w;
+  //   printf("Edge %d: ", i + 1);
+  //   scanf("%d %d %d", &u, &v, &w);
+  //
+  //   if (Insert(&lg, u, v, w) == ERROR) {
+  //     printf("  Insert failed! Invalid vertex numbers or edge already
+  //     exists.\n"); i--; // 重新输入这条边
+  //   } else {
+  //     printf("  Insert success.\n");
+  //   }
+  // }
+  //
+  // // 输入遍历起点
+  // printf("\nPlease input the start vertex for BFS: ");
+  // scanf("%d", &start);
+  // BFS(&lg, start);
+  //
+  // printf("Please input the start vertex for DFS: ");
+  // scanf("%d", &start);
+  // DFS(&lg, start);
+  //
+  // // 销毁图
+  // Destroy(&lg);
   // =====================================
 
   return 0;
 }
-
 
 // 递归DFS辅助函数
 void DFS_Recursive(LGraph *lg, int v, bool *visited) {
@@ -111,7 +110,7 @@ Status BFS(LGraph *lg, int start) {
   if (start < 0 || start >= lg->n)
     return ERROR;
 
-  bool *visited = (bool *) malloc(sizeof(bool) * lg->n);
+  bool *visited = (bool *)malloc(sizeof(bool) * lg->n);
   for (int i = 0; i < lg->n; i++) {
     visited[i] = false;
   }
@@ -151,7 +150,7 @@ Status DFS(LGraph *lg, int start) {
   if (start < 0 || start >= lg->n)
     return ERROR;
 
-  bool *visited = (bool *) malloc(sizeof(bool) * lg->n);
+  bool *visited = (bool *)malloc(sizeof(bool) * lg->n);
   for (int i = 0; i < lg->n; i++) {
     visited[i] = false;
   }
@@ -164,5 +163,3 @@ Status DFS(LGraph *lg, int start) {
 
   return OK;
 }
-
-

@@ -46,3 +46,4 @@ Thumbs.db
 # Backup Files
 *.bak
 *.backup
+/Ex4/output/result.csv
